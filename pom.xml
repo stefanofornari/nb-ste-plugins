@@ -14,6 +14,7 @@
         <module>nb-javafx-toolkit</module>
         <module>nb-jwt-editor</module>
         <module>nb-project-info</module>
+        <module>nb-uzzo-workflow</module>
         <module>portal</module>
     </modules>
 
@@ -21,7 +22,8 @@
         <nb-javafx-toolkit.version>0.0.7</nb-javafx-toolkit.version>
         <nb-jwt-editor.version>0.0.4</nb-jwt-editor.version>
         <nb-ide-restart.version>0.0.3</nb-ide-restart.version>
-        <nb-project-info.version>0.0.1</nb-project-info.version>
+        <nb-project-info.version>0.0.3</nb-project-info.version>
+	<nb-uzzo-workflow.version>0.0.0</nb-uzzo-workflow.version>
         <downlaod.url>https://repo.maven.apache.org/maven2/com/github/stefanofornari/</downlaod.url>
     </properties>
 
