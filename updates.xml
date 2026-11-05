@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
 <!DOCTYPE module_updates PUBLIC "-//NetBeans//DTD Autoupdate Catalog 2.8//EN" "https://netbeans.apache.org/dtds/autoupdate-catalog-2_8.dtd">
-<module_updates timestamp="05/27/11/13/07/2026">
+<module_updates timestamp="17/35/22/05/11/2026">
 
 
 
@@ -21,12 +21,12 @@
     <message_digest algorithm="SHA-512" value="f5cf9195fd4e92ae9696ca1b0aef11e41d3ea5d09f0648700b074b1429e8af2010d14d0448b05b81777844b4efdf063815ec45ec85faa065d7fcb8b3757393b9"/>
 </module>
 
-<module codenamebase="com.github.stefanofornari.nb.project.info" distribution="nb-project-info-0.0.1.nbm" downloadsize="32067" homepage="https://github.com/stefanofornari/nb-project-info" license="6B7E1AC9" moduleauthor="Stefano Fornari" needsrestart="false" releasedate="2026/05/29">
+<module codenamebase="com.github.stefanofornari.nb.project.info" distribution="nb-project-info-0.0.3.nbm" downloadsize="34576" homepage="https://github.com/stefanofornari/nb-project-info" license="6B7E1AC9" moduleauthor="Stefano Fornari" needsrestart="false" releasedate="2026/11/04">
         
-    <manifest OpenIDE-Module="com.github.stefanofornari.nb.project.info" OpenIDE-Module-Display-Category="IDE" OpenIDE-Module-Implementation-Version="0.0.1" OpenIDE-Module-Long-Description="NetBeans plugin to display project's README and other files in the project tree" OpenIDE-Module-Module-Dependencies="org.netbeans.modules.projectapi/1 &gt; 1.94, org.netbeans.modules.projectuiapi/1 &gt; 1.112.0.8, org.openide.nodes &gt; 7.68, org.openide.filesystems &gt; 9.36, org.openide.loaders &gt; 7.93, org.openide.util &gt; 9.31, org.openide.util.lookup &gt; 8.57, org.openide.util.ui &gt; 9.32, org.netbeans.modules.queries/1 &gt; 1.66" OpenIDE-Module-Name="NetBeans Project Info" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="NetBeans plugin to display project's README and other files in the project tree" OpenIDE-Module-Specification-Version="0.0.1"/>
+    <manifest OpenIDE-Module="com.github.stefanofornari.nb.project.info" OpenIDE-Module-Display-Category="IDE" OpenIDE-Module-Implementation-Version="0.0.3" OpenIDE-Module-Long-Description="NetBeans plugin to display project's README and other files in the project tree" OpenIDE-Module-Module-Dependencies="org.netbeans.modules.projectapi/1 &gt; 1.94, org.netbeans.modules.projectuiapi/1 &gt; 1.112.0.8, org.openide.nodes &gt; 7.68, org.openide.filesystems &gt; 9.36, org.openide.loaders &gt; 7.93, org.openide.util &gt; 9.31, org.openide.util.lookup &gt; 8.57, org.openide.util.ui &gt; 9.32, org.netbeans.modules.queries/1 &gt; 1.66" OpenIDE-Module-Name="NetBeans Project Info" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="NetBeans plugin to display project's README and other files in the project tree" OpenIDE-Module-Specification-Version="0.0.3"/>
         
 
-    <message_digest algorithm="SHA-512" value="5f51ab602fc1a1588a6330bbf11bfa3ef42d348dd21317e387618e118318dc329474517063226691fa29c6e1207223550115855ceee48590aa6c990e87ec46bc"/>
+    <message_digest algorithm="SHA-512" value="7f2458f018212220bd052338fd113e0effc4d2f6754581371ea22efbcda6ea53959a5afc5d0f4c3c14d3f28a057f48c98850cc353670000c6f7902536eb870f1"/>
 </module>
 
 <module codenamebase="com.github.stefanofornari.nb.ide.restart" distribution="nb-ide-restart-0.0.3.nbm" downloadsize="38248" homepage="https://github.com/stefanofornari/nb-restart" license="17332299" needsrestart="false" releasedate="2026/07/02">
@@ -37,6 +37,14 @@
     <message_digest algorithm="SHA-512" value="958f6494be43f9e445d659b6fe6a0663892e90848ffe742a6ee329251505ae9608323ebd8589fd188f9780e3c401844a782670d1cf94a2c8663dcd09423e0922"/>
 </module>
 
+<module codenamebase="com.github.stefanofornari.nb.uzzo.workflow" distribution="nb-uzzo-workflow-0.0.0.nbm" downloadsize="877625" homepage="https://github.com/stefanofornari/nb-uzzo-workflow" license="E2B6C5F4" needsrestart="false" releasedate="2026/11/01">
+        
+    <manifest OpenIDE-Module="com.github.stefanofornari.nb.uzzo.workflow" OpenIDE-Module-Display-Category="com.github.stefanofornari" OpenIDE-Module-Implementation-Version="0.0.0" OpenIDE-Module-Long-Description="&lt;html&gt; &lt;p&gt;Brings the Uzzo Workflow and Knowledge Base into NetBeans projects.&lt;/p&gt; &lt;p&gt;Uzzo is an AI Development Workflow based on three main interactive activities:&lt;/p&gt; &lt;ol&gt; &lt;li&gt;&lt;b&gt;Scoping&lt;/b&gt; - analyzes an idea, feature request, requirement, or user story and refines it until the boundaries of what you want to do are solid, if still high-level.&lt;/li&gt; &lt;li&gt;&lt;b&gt;Story generation&lt;/b&gt; - uses the available information and scope to produce INVEST-compliant user stories that make each piece of a feature easy to understand and track.&lt;/li&gt; &lt;li&gt;&lt;b&gt;Coding&lt;/b&gt; - develops a user story from the scope, the user story, project information, the technology stack, and the coding standard.&lt;/li&gt; &lt;/ol&gt; &lt;p&gt;All this information is structured in the Uzzo Knowledge Base, which this module brings into the project tree.&lt;/p&gt; &lt;p&gt;The module adds a top-level &lt;b&gt;Uzzo Knowledge Base&lt;/b&gt; folder whenever the project contains a top-level &lt;tt&gt;uzz&lt;/tt&gt; folder, opens knowledge base documents in a separate editor deck, and keeps the tree in sync with file-system changes, both automatically and on demand.&lt;/p&gt; &lt;/html&gt;" OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.58, org.netbeans.modules.projectapi/1 &gt; 1.102, org.netbeans.modules.projectuiapi/1 &gt; 1.119.0.8, org.netbeans.modules.projectuiapi.base/1 &gt; 1.116.0.9, org.openide.awt &gt; 7.98, org.openide.dialogs &gt; 7.77, org.openide.filesystems &gt; 9.43, org.openide.loaders &gt; 7.100, org.openide.nodes &gt; 7.75, org.openide.util &gt; 9.38, org.openide.util.lookup &gt; 8.64, org.openide.util.ui &gt; 9.39, org.openide.windows &gt; 6.107" OpenIDE-Module-Name="Uzzo Workflow for Netbeans" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Brings the Uzzo Workflow and Knowledge Base into NetBeans projects." OpenIDE-Module-Specification-Version="0.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="656622b6957e5e12ddfa15e08e928270d1a01efdcd0188decdfc1d104d578419af70f29fe05a7d17481f1d6f9e50322a38028d3e2830143a8ebd9fe1b9091863"/>
+</module>
+
 <license name="1A232D0C">Copyright  2026
 -----------------------------------------------------
 License terms:
@@ -44,6 +52,189 @@ GPL v2 with Classpath exeption - https://github.com/openjdk/jfx/blob/master/LICE
 Apache License, Version 2.0 - http://www.apache.org/licenses/LICENSE-2.0.txt,
 MIT - https://opensource.org/license/mit-0,
 BSD - https://opensource.org/license/bsd-3-clause-open-mpi</license>
+<license name="E2B6C5F4">Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+"License" shall mean the terms and conditions for use, reproduction,
+and distribution as defined by Sections 1 through 9 of this document.
+
+"Licensor" shall mean the copyright owner or entity authorized by
+the copyright owner that is granting this License.
+
+"Legal Entity" shall mean the union of the acting entity and all
+other entities that control, are controlled by, or are under common
+control with that entity. For the purposes of this definition,
+"control" means (i) the power, direct or indirect, to cause the
+direction or management of such entity, whether by contract or
+otherwise, or (ii) ownership of fifty percent (50%) or more of the
+outstanding shares, or (iii) the power, direct or indirect, to cast
+the votes of fifty percent (50%) or more of the outstanding shares.
+
+"You" (or "Your") shall mean an individual or Legal Entity
+exercising permissions granted by this License.
+
+"Source" form shall mean the preferred form for making modifications,
+including but not limited to software source code, documentation
+source, and configuration files.
+
+"Object" form shall mean any form resulting from mechanical
+transformation or translation of a Source form, including but
+not limited to compiled object code, generated documentation,
+and conversions to other media types.
+
+"Work" shall mean the work of authorship, whether in Source or
+Object form, made available under the License, as indicated by a
+copyright notice that is included in or attached to the work
+(an example is provided in the Appendix below).
+
+"Derivative Works" shall mean any work, whether in Source or Object
+form, that is based on (or derived from) the Work and for which the
+editorial revisions, annotations, elaborations, or other modifications
+represent, as a whole, an original work of authorship. For the purposes
+of this License, Derivative Works shall not include works that remain
+separable from, or merely link (or bind by name) to the interfaces of,
+the Work and Derivative Works thereof.
+
+"Contribution" shall mean any work of authorship, including
+the original version of any work and any modifications or additions
+to that work, that is intentionally submitted to Licensor for inclusion
+in the Work by the copyright owner or by an individual or Legal Entity
+authorized to submit on behalf of the copyright owner. For the purposes
+of this definition, "submitted" means any form of electronic, verbal,
+or written communication sent to the Licensor or its representatives,
+including but not limited to communication on electronic mailing lists,
+bulletin board systems, or similar communication channels, but excluding
+communication that is conspicuously marked or otherwise designated in
+writing by the copyright owner as "Not a Contribution."
+
+"Contributor" shall mean Licensor and any individual or Legal Entity
+on behalf of whom a Contribution has been received by Licensor and
+subsequently incorporated within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of
+this License, each Contributor hereby grants to You a perpetual,
+worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+copyright license to reproduce, prepare Derivative Works of,
+publicly display, publicly perform, sublicense, and distribute the
+Work and such Derivative Works in Source or Object form.
+
+3. Grant of Patent License. Subject to the terms and conditions of
+this License, each Contributor hereby grants to You a perpetual,
+worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+(except as stated in this section) patent license to make, have made,
+use, offer to sell, sell, import, and otherwise transfer the Work,
+where such license applies only to those patent claims licensable
+by such Contributor that are necessarily infringed by their
+Contribution(s) alone or by combination of their Contribution(s)
+with the Work to which such Contribution(s) was submitted. If You
+institute patent litigation against any entity (including a
+cross-claim or counterclaim in a lawsuit) alleging that the Work
+or a Contribution incorporated within the Work constitutes direct
+or contributory patent infringement, then any patent licenses
+granted to You under this License for that Work shall terminate
+as of the date such litigation is instituted.
+
+4. Redistribution. You may reproduce and distribute copies of the
+Work or Derivative Works thereof in Source or Object form, with
+or without modifications, and in Source or Object form, provided
+that You meet the following conditions:
+
+(a) You must give any other recipients of the Work or
+Derivative Works a copy of this License; and
+
+(b) You must cause any modified files to carry prominent notices
+stating that You changed the files; and
+
+(c) You must retain, in the Source form of any Derivative Works
+that You distribute, all copyright, patent, trademark, and
+attribution notices from the Source form of the Work,
+excluding those notices that do not pertain to any part of
+the Derivative Works; and
+
+(d) If the Work includes a "NOTICE" text file as part of its
+distribution, then any Derivative Works that You distribute must
+include a readable copy of the NOTICE file, the information
+contained therein, or an equivalent mechanism, in the same
+form as the Work, or in a manner that is readily accessible
+and available to the public, as applicable, in the same form as
+the Work.
+
+5. Submission of Contributions. Unless You explicitly state otherwise,
+any Contribution intentionally submitted for inclusion in the Work
+by You to the Licensor shall be under the terms and conditions of
+this License, without any additional terms or conditions.
+Notwithstanding the above, nothing herein shall supersede or modify
+the terms of any separate agreement you may have with Licensor
+regarding such Contributions.
+
+6. Trademarks. This License does not grant permission to use the trade
+names, trademarks, service marks, or product names of the Licensor,
+except as required for reasonable and customary use in describing the
+origin of the Work and reproducing the content of the NOTICE file.
+
+7. Disclaimer of Warranty. Unless required by applicable law or
+agreed to in writing, Licensor provides the Work (and each
+Contributor provides its Contributions) on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+implied, including, without limitation, warranties or conditions
+of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+PARTICULAR PURPOSE. You are solely responsible for determining the
+appropriateness of using or redistributing the Work and assume any
+risks associated with Your exercise of permissions under this License.
+
+8. Limitation of Liability. In no event and under no legal theory,
+whether in tort (including negligence), contract, or otherwise,
+unless required by applicable law or agreed to in writing, shall
+any Contributor be liable to You for damages, including any direct,
+indirect, special, incidental, or consequential damages of any
+character arising as a result of this License or the use of the Work
+(including but not limited to damages for loss of goodwill, work
+stopping, or� according to the terms of this License or otherwise),
+even if such Contributor has been advised of the possibility of such
+damages.
+
+9. Accepting Warranty or Additional Liability. While redistributing
+the Work or Derivative Works thereof, You may choose to offer,
+and charge a fee for, acceptance of support, warranty, or
+additional liability obligations consistent with this License. However,
+in accepting such obligations, You act solely on Your own behalf
+and on Your own responsibility, not on behalf of any other Contributor,
+and only if You agree to such obligations, both of which must be
+accepted by You in writing.
+
+END OF TERMS AND CONDITIONS
+
+APPENDIX: How to apply the Apache License to your work.
+
+To apply the Apache License to your work, attach the following
+boilerplate notice, with the fields enclosed by brackets "[]"
+replaced with your own identifying information. (Don't include
+the brackets!) The text should be enclosed in the appropriate
+comment syntax for the file format. We also recommend that a
+file or class name and description of purpose be included on the
+same "printed page" as the copyright notice for easier
+identification within third-party archives.
+
+Copyright [yyyy] [name of copyright owner]
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-----------------------------------------------------
+Apache License, Version 2.0</license>
 <license name="9DF42828">Copyright  2026
 -----------------------------------------------------
 License terms:
