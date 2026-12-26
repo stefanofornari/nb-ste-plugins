@@ -18,3 +18,12 @@ git commit -m"publish new versions" . && git push
    3.1. add `my-module` to `<modules>`
    3.2. optionally set the version property as used in the module pom
    (e.g. <my-module.version>0.0.0</my-module.version>
+   
+## Tracking
+
+The updates.xml url is tracked with a combination of the services:
+
+1. (clicktag.io)[https://clicktag.app/app/stefanofornari.github.io] (to track the download)
+2. (Cloudflare)[https://dash.cloudflare.com/18f3aebca2894e426453a9eeb994ef5e/home] (for redirection after tracking)
+
+See (Cloudflare Worker Setup)[cloudflare-worker-setup.md]
