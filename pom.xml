@@ -22,7 +22,7 @@
     <properties>
         <nb-javafx-toolkit.version>0.1.1</nb-javafx-toolkit.version>
         <nb-jwt-editor.version>0.0.4</nb-jwt-editor.version>
-        <nb-ide-restart.version>0.0.3</nb-ide-restart.version>
+        <nb-ide-restart.version>0.0.4</nb-ide-restart.version>
         <nb-project-info.version>0.0.3</nb-project-info.version>
 	<nb-uzzo-workflow.version>0.0.1</nb-uzzo-workflow.version>
         <nb-quick-question.version>0.0.3</nb-quick-question.version>
