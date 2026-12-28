@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
 <!DOCTYPE module_updates PUBLIC "-//NetBeans//DTD Autoupdate Catalog 2.8//EN" "https://netbeans.apache.org/dtds/autoupdate-catalog-2_8.dtd">
-<module_updates timestamp="48/26/11/26/12/2026">
+<module_updates timestamp="11/07/23/28/12/2026">
 
 
 
@@ -29,12 +29,12 @@
     <message_digest algorithm="SHA-512" value="7f2458f018212220bd052338fd113e0effc4d2f6754581371ea22efbcda6ea53959a5afc5d0f4c3c14d3f28a057f48c98850cc353670000c6f7902536eb870f1"/>
 </module>
 
-<module codenamebase="com.github.stefanofornari.nb.ide.restart" distribution="nb-ide-restart-0.0.3.nbm" downloadsize="38248" homepage="https://github.com/stefanofornari/nb-restart" license="17332299" needsrestart="false" releasedate="2026/07/02">
+<module codenamebase="com.github.stefanofornari.nb.ide.restart" distribution="nb-ide-restart-0.0.4.nbm" downloadsize="38479" homepage="https://github.com/stefanofornari/nb-restart" license="17332299" needsrestart="false" releasedate="2026/11/20">
         
-    <manifest OpenIDE-Module="com.github.stefanofornari.nb.ide.restart" OpenIDE-Module-Display-Category="Base IDE" OpenIDE-Module-Implementation-Version="0.0.3" OpenIDE-Module-Long-Description="NetBeans plug-in that adds a Restart action to the File menu (File → Restart) with Ctrl+Alt+Backspace shortcut&lt;p&gt;&lt;/p&gt;&lt;center&gt;&lt;a href=&quot;https://github.com/stefanofornari/nb-restart&quot;&gt;https://github.com/stefanofornari/nb-restart&lt;/a&gt;&lt;/center&gt;" OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.59, org.openide.awt &gt; 7.99, org.openide.windows &gt; 6.108, org.openide.util.lookup &gt; 8.65, org.openide.util &gt; 9.39, org.openide.text &gt; 6.100, org.netbeans.modules.editor.lib/3 &gt; 4.38.0.23.3.55, org.netbeans.modules.editor.lib2/1 &gt; 2.51.0.55.3, org.netbeans.modules.java.editor.lib/1 &gt; 1.61.0.12, org.openide.filesystems &gt; 9.44, org.openide.loaders &gt; 7.101, org.openide.dialogs &gt; 7.78, org.openide.util.ui &gt; 9.40, org.openide.modules &gt; 7.79, com.github.stefanofornari.nb.javafx.toolkit &gt; 0.0.6" OpenIDE-Module-Name="NetBeans Restart" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="NetBeans plug-in that adds a Restart action to the File menu (File → Restart) with Ctrl+Alt+Backspace shortcut" OpenIDE-Module-Specification-Version="0.0.3"/>
+    <manifest OpenIDE-Module="com.github.stefanofornari.nb.ide.restart" OpenIDE-Module-Display-Category="Base IDE" OpenIDE-Module-Implementation-Version="0.0.4" OpenIDE-Module-Long-Description="NetBeans plug-in that adds a Restart action to the File menu (File → Restart) with Ctrl+Alt+Backspace shortcut&lt;p&gt;&lt;/p&gt;&lt;center&gt;&lt;a href=&quot;https://github.com/stefanofornari/nb-restart&quot;&gt;https://github.com/stefanofornari/nb-restart&lt;/a&gt;&lt;/center&gt;" OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.59, org.openide.windows &gt; 6.108, org.openide.util.lookup &gt; 8.65, org.openide.util &gt; 9.39, org.openide.text &gt; 6.100, org.netbeans.modules.editor.lib/3 &gt; 4.38.0.23.3.55, org.netbeans.modules.editor.lib2/1 &gt; 2.51.0.55.3, org.netbeans.modules.java.editor.lib/1 &gt; 1.61.0.12, org.openide.filesystems &gt; 9.44, org.openide.loaders &gt; 7.101, org.openide.dialogs &gt; 7.78, org.openide.util.ui &gt; 9.40, org.openide.modules &gt; 7.79, org.netbeans.libs.javafx &gt; 2.38, com.github.stefanofornari.nb.javafx.toolkit &gt; 0.1.0" OpenIDE-Module-Name="NetBeans Restart" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="NetBeans plug-in that adds a Restart action to the File menu (File → Restart) with Ctrl+Alt+Backspace shortcut" OpenIDE-Module-Specification-Version="0.0.4"/>
         
 
-    <message_digest algorithm="SHA-512" value="958f6494be43f9e445d659b6fe6a0663892e90848ffe742a6ee329251505ae9608323ebd8589fd188f9780e3c401844a782670d1cf94a2c8663dcd09423e0922"/>
+    <message_digest algorithm="SHA-512" value="df7f10f067e6b3a15896095587351e16e19b63750a4754a963c02339ef906e404d395a5ea8a4ecb92d7e68163cb30c771f7302fb42955a149927f1fca35bb98b"/>
 </module>
 
 <module codenamebase="com.github.stefanofornari.nb.quick.question" distribution="nb-quick-question-0.0.3.nbm" downloadsize="61646892" homepage="https://github.com/stefanofornari/quick-question" license="FC3B9718" needsrestart="false" releasedate="2026/12/24">
